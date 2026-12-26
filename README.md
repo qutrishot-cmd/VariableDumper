@@ -5,7 +5,7 @@ A Windows desktop tool that lists the fields in a .NET program, shows their valu
 - **Static (DLL)** reads a `.dll` or `.exe` from disk without running any of its code.
 - **Live (Process)** reads current values from a running process or a memory dump.
 
-![Static mode showing field values recovered from a DLL](docs/static-mode.png)
+![Static mode showing field values recovered from a DLL](DotNetVariableDumper/docs/static-mode.png)
 
 ## Features
 
@@ -57,7 +57,7 @@ For apps built with .NET Core or .NET 5 and later, open `App.dll`. The `App.exe`
 
 The process is paused while a dump is running and resumes when it ends. **Open File** loads a memory dump in this mode.
 
-![Live mode showing values from a running process](docs/live-mode.png)
+![Live mode showing values from a running process](DotNetVariableDumper/docs/live-mode.png)
 
 The **Live Options** menu controls whether instance fields are read, whether framework types are included, and how many objects of each type are listed (10 by default).
 
@@ -65,13 +65,13 @@ The **Live Options** menu controls whether instance fields are read, whether fra
 
 Use the **Types** button next to the filter box to tick the types you want, such as `string`, `int` or `uint`. The tree and the list both follow it. Exports always include every type.
 
-![The Types button set to string, int and uint](docs/type-picker.png)
+![The Types button set to string, int and uint](DotNetVariableDumper/docs/type-picker.png)
 
 ### Change a value
 
 Select a field and click **Edit Value**, or double-click its row. Numbers can be decimal or hex (`0xFF`), and enums accept names, numbers or combinations such as `Read | Write`.
 
-![The Edit Value dialog](docs/edit-value.png)
+![The Edit Value dialog](DotNetVariableDumper/docs/edit-value.png)
 
 **In static mode**, edits stay in memory until you click **Save Modified**, which writes a new file. The original is never overwritten. You can edit:
 
