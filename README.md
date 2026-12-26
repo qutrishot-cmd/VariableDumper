@@ -17,7 +17,6 @@ A Windows desktop tool that lists the fields in a .NET program, shows their valu
 | Static fields | Starting value, where it can be worked out | Current value |
 | Instance fields | Name and type only | Values from reachable objects |
 | Structs, classes, arrays, lists | Primitive array initializers | Expanded inline |
-
 | Editing | Saved to a new file | Written to the running process |
 
 You can also browse by module, type and field, choose which types to list, filter and sort the results, and export them to JSON or CSV.
